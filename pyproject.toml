@@ -20,5 +20,10 @@ classifiers = [
     "Topic :: Utilities",
 ]
 
+[project.urls]
+Homepage = "https://github.com/bsaater/termuxclip"
+Repository = "https://github.com/bsaater/termuxclip"
+Issues = "https://github.com/bsaater/termuxclip/issues"
+
 [tool.setuptools]
 packages = ["termuxclip"]
